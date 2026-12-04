@@ -1,0 +1,6 @@
+{
+  "name": "Toque Rápido",
+  "description": "Botão flutuante leve para desligar dados móveis, tocar na parte inferior configurável, aguardar 4s, reativar dados, aguardar 3s e tocar novamente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toque Rápido</string>
+    <string name="accessibility_service_description">Exibe o botão flutuante na tela, alterna os dados móveis pelo painel rápido e executa os toques configurados na parte inferior da tela.</string>
+    <string name="cd_floating_trigger">Acionar sequência rápida</string>
+    <string name="cd_floating_cancel">Cancelar sequência em andamento</string>
+    <string name="cd_target_crosshair">Posição configurável do toque inferior</string>
+    <string name="status_service_active">Botão flutuante ativo</string>
+    <string name="status_service_inactive">Serviço de acessibilidade desativado</string>
+    <string name="action_enable_service">Ativar Botão Flutuante</string>
+    <string name="action_disable_service">Configurar Acessibilidade</string>
+    <string name="action_pick_on_screen">Ajustar na Tela</string>
+    <string name="action_test_tap">Testar Toque</string>
+    <string name="action_run_sequence">Executar Agora</string>
+    <string name="action_cancel_sequence">Cancelar</string>
+    <string name="action_reset_position">Centralizar Inferior</string>
+</resources>
